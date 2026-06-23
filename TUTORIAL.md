@@ -798,6 +798,28 @@ pip install filterpy scipy lap
 4. **Train YOLO on your own dataset:**
    Follow the [Ultralytics custom training guide](https://docs.ultralytics.com/modes/train/)
 
+5. **git setup**
+      # Navigate to your project (you're already here)
+      cd E:\AG_Workspace\DemoAi
+
+      # Initialize git
+      git init
+
+      # Add all files (gitignore will exclude venv, models, etc.)
+      git add .
+
+      # Verify what's being committed (optional but recommended)
+      git status
+
+      # Commit
+      git commit -m "Initial commit: Person Counter with YOLOv11 + SORT + Gender Classification"
+
+      # Add your GitHub repo as remote (replace YOUR_USERNAME with your GitHub username)
+      git remote add origin https://github.com/YOUR_USERNAME/DemoAi.git
+
+      # Push to GitHub
+      git push -u origin master
+
 ---
 
 ## Quick Reference Card
